@@ -1,7 +1,7 @@
 <img width="1584" height="396" alt="Banner Linkedin" src="https://github.com/user-attachments/assets/2235b909-415a-4ac7-bdad-e5e8c6306da7" />
 
  
-<div align="center">
+
 
 # Agustina Grassi Minoldo
 
@@ -11,7 +11,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1E1E1E?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/agustinagrassiminoldo/)
 [![Portfolio UX/UI](https://img.shields.io/badge/Portfolio_UX/UI-1E1E1E?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1HoCwh9cScRWvCgAHuCEUTiAohVwTiZPG)
 
-</div>
+
 
 ---
 
