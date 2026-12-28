@@ -1,4 +1,6 @@
-<img width="1584" height="396" alt="Banner Linkedin" src="https://github.com/user-attachments/assets/2235b909-415a-4ac7-bdad-e5e8c6306da7" />
+<style>
+  .container-lg h1:first-child { display: none !important; }
+</style><img width="1584" height="396" alt="Banner Linkedin" src="https://github.com/user-attachments/assets/2235b909-415a-4ac7-bdad-e5e8c6306da7" />
 
  
 
